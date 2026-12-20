@@ -17,7 +17,7 @@ class Settings(BaseSettings):
         extra="ignore",
     )
 
-    app_name: str = "quanthealth-agent"
+    app_name: str = "metrivital-agent"
     ai_base_url: str = "http://localhost:4000"
     ai_api_key: str = "sk-local-dev"
     ai_model: str = "fast"

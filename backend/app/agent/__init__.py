@@ -1,7 +1,7 @@
 """Health Agent kernel — RAG citations + tools + replayable traces.
 
 SOTA-aligned harness (no LangGraph): explicit tools/retriever, immutable
-trace steps, golden-set eval. Product surface lives in QuantHealth/TimeMetric.
+trace steps, golden-set eval. Product surface lives in MetriVital (时量).
 """
 
 from __future__ import annotations

@@ -1,8 +1,8 @@
-# quanthealth-agent
+# metrivital-agent
 
 **Reproducible health Agent kernel** — single-agent + multi-tool + RAG citations + replayable Trace + golden-set eval.
 
-Extracted from [QuantHealth / TimeMetric](https://gitee.com/kimiscircle/quanthealth) for a clean public portfolio (no payments / user DB).
+Extracted from [MetriVital / 时量](https://gitee.com/kimiscircle/metrivital) for a clean public portfolio (no payments / user DB).
 
 > **Not medical advice.** Educational demo only. Do not use for diagnosis or treatment decisions.
 
