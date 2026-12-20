@@ -4,6 +4,8 @@
 
 Extracted from [MetriVital / 时量](https://gitee.com/kimiscircle/metrivital) for a clean public portfolio (no payments / user DB).
 
+Portfolio: [jaceho.github.io/me](https://jaceho.github.io/me/) · case write-up: [经历与作品](https://jaceho.github.io/me/work.html#cases).
+
 > **Not medical advice.** Educational demo only. Do not use for diagnosis or treatment decisions.
 
 ## Why this exists
